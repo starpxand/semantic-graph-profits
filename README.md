@@ -5,6 +5,7 @@
 ![Version](https://img.shields.io/badge/version-1.0.0-5A82E7?style=for-the-badge)
 ![Status](https://img.shields.io/badge/status-active-4CAF50?style=for-the-badge)
 ![Language](https://img.shields.io/badge/lang-RU-blue?style=for-the-badge)
+</div>
 
 > **Тема исследования:** Продуктовые профиты от внедрения чат-бота в систему навигации по семантическому графу
 
@@ -207,7 +208,3 @@
 
 ---
 
-<div align="center">
-
-
-</div>
